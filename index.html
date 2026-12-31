@@ -545,6 +545,9 @@
       .award-item.award-best::before {
         background: linear-gradient(180deg, #f59e0b, #d97706);
       }
+      .award-item.award-candidate::before {
+        background: linear-gradient(180deg, #fb923c, #c94f16);
+      }
       .award-item.award-excellent::before {
         background: linear-gradient(180deg, #d97706, #b45309);
       }
@@ -681,6 +684,11 @@
         color: #b45309;
         background: #fef3c7;
         border: 1px solid #fde68a;
+      }
+      .award-badge.candidate {
+        color: #9a3412;
+        background: #fff7ed;
+        border: 1px solid #fdba74;
       }
       .award-badge.excellent {
         color: #b45309;
@@ -968,7 +976,9 @@
               Shih, Kuei-Ping, Tsai, Yu-Sheng,
               <span class="author-self">Chen, Yen-Da</span>, and Wang, San-Yuan
             </div>
-            <div class="pub-venue">Sensors, Vol. 24, No. 17, 5535 (MDPI).</div>
+            <div class="pub-venue">
+              Sensors, Vol. 24, No. 17, 5535 (MDPI).
+            </div>
             <div class="pub-actions">
               <a
                 href="https://www.mdpi.com/1424-8220/24/17/5535"
@@ -978,7 +988,33 @@
               >
             </div>
           </li>
+
           <!-- 2023 -->
+          <li class="pub-item conference">
+            <div class="pub-meta">
+              <span class="badge-type conference">Conference</span>
+              <span class="pub-year">2023</span>
+            </div>
+            <div class="pub-title">
+              AI-DAS: AI-Based Driving Assistance System for Scooters for
+              Traffic Accident Avoidance
+            </div>
+            <div class="pub-authors">
+              <span class="author-self">Chen, Yen-Da</span> and Chang, Yu-Cheng
+            </div>
+            <div class="pub-venue">
+              Engineering Proceedings, Vol. 55, No. 1, 58 (MDPI).
+            </div>
+            <div class="pub-actions">
+              <a
+                href="https://www.mdpi.com/2673-4591/55/1/58"
+                target="_blank"
+                class="pub-link"
+                >MDPI / Proceedings ↗</a
+              >
+            </div>
+          </li>
+
           <li class="pub-item conference">
             <div class="pub-meta">
               <span class="badge-type conference">Conference</span>
@@ -1002,31 +1038,6 @@
                 target="_blank"
                 class="pub-link"
                 >DOI / IEEE Xplore ↗</a
-              >
-            </div>
-          </li>
-
-          <li class="pub-item conference">
-            <div class="pub-meta">
-              <span class="badge-type conference">Conference</span>
-              <span class="pub-year">2023</span>
-            </div>
-            <div class="pub-title">
-              AI-DAS: AI-Based Driving Assistance System for Scooters for
-              Traffic Accident Avoidance
-            </div>
-            <div class="pub-authors">
-              <span class="author-self">Chen, Yen-Da</span> and Chang, Yu-Cheng
-            </div>
-            <div class="pub-venue">
-              Engineering Proceedings, Vol. 55, No. 1, 58 (MDPI).
-            </div>
-            <div class="pub-actions">
-              <a
-                href="https://www.mdpi.com/2673-4591/55/1/58"
-                target="_blank"
-                class="pub-link"
-                >MDPI / Proceedings ↗</a
               >
             </div>
           </li>
@@ -2079,16 +2090,22 @@
               class="filter-btn active"
               onclick="filterAwards('all', this)"
             >
-              全部 (11)
+              全部 (19)
             </button>
             <button class="filter-btn" onclick="filterAwards('best', this)">
-              最佳論文獎 (4)
+              最佳論文獎 (9)
+            </button>
+            <button
+              class="filter-btn"
+              onclick="filterAwards('candidate', this)"
+            >
+              最佳論文候選 (2)
             </button>
             <button
               class="filter-btn"
               onclick="filterAwards('excellent', this)"
             >
-              優秀論文獎 (2)
+              優秀論文獎 (3)
             </button>
             <button
               class="filter-btn"
@@ -2201,6 +2218,146 @@
               下一代無線區域網路下實時應用之低延遲網路媒介存取控制協定設計
             </div>
             <div class="award-conf">Mobile Computing Workshop (MC 2021)</div>
+          </li>
+
+          <!-- 2019 最佳論文獎 (ICAIoT) -->
+          <li class="award-item award-best best">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2019</span>
+                <span class="award-badge best">🥇 最佳論文獎</span>
+              </div>
+              <div class="award-date">July 8-11, 2019</div>
+            </div>
+            <div class="award-paper-title">
+              An Interference Detection Full-Duplex MAC Protocol with Frame
+              Testing for Next Generation WLANs
+            </div>
+            <div class="award-conf">
+              International Conference of Artificial Intelligent and Internet of
+              Things (ICAIoT 2019), Chuzhou, Anhui, China
+            </div>
+          </li>
+
+          <!-- 2018 優秀論文獎 (MC) -->
+          <li class="award-item award-excellent excellent">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2018</span>
+                <span class="award-badge excellent">🏆 優秀論文獎</span>
+              </div>
+              <div class="award-date">Aug. 26-27, 2018</div>
+            </div>
+            <div class="award-paper-title">
+              設計一頻道竊用全雙工媒體存取控制協定以提昇同頻全雙工無線區域網路中非對稱傳輸之效能
+            </div>
+            <div class="award-conf">Mobile Computing Workshop (MC 2018)</div>
+          </li>
+
+          <!-- 2012 最佳論文獎 (WASN) -->
+          <li class="award-item award-best best">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2012</span>
+                <span class="award-badge best">🥇 最佳論文獎</span>
+              </div>
+              <div class="award-date">Aug. 29-30, 2012</div>
+            </div>
+            <div class="award-paper-title">
+              SSRP: A Sound Speed Adaptive Routing Protocol for Large-scale
+              Underwater Acoustic Sensor Networks
+            </div>
+            <div class="award-conf">
+              Workshop on Wireless Ad Hoc and Sensor Networks (WASN 2012)
+            </div>
+          </li>
+
+          <!-- 2011 最佳論文候選 (MC) -->
+          <li class="award-item award-candidate candidate">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2011</span>
+                <span class="award-badge candidate">🎖️ 最佳論文候選</span>
+              </div>
+              <div class="award-date">Jun. 17, 2011</div>
+            </div>
+            <div class="award-paper-title">
+              A Large-scale Routing Protocol for Underwater Acoustic Sensor
+              Networks
+            </div>
+            <div class="award-conf">Mobile Computing Workshop (MC 2011)</div>
+          </li>
+
+          <!-- 2010 最佳論文獎 (TANET) -->
+          <li class="award-item award-best best">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2010</span>
+                <span class="award-badge best">🥇 最佳論文獎</span>
+              </div>
+              <div class="award-date">Oct. 27-29, 2010</div>
+            </div>
+            <div class="award-paper-title">
+              A Dynamic Slot Scheduling MAC Protocol for TDMA-based Underwater
+              Acoustic Sensor Networks
+            </div>
+            <div class="award-conf">
+              Taiwan Academic Network Conference (TANET 2010)
+            </div>
+          </li>
+
+          <!-- 2009 最佳論文候選 (WASN) -->
+          <li class="award-item award-candidate candidate">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2009</span>
+                <span class="award-badge candidate">🎖️ 最佳論文候選</span>
+              </div>
+              <div class="award-date">Sep. 10-11, 2009</div>
+            </div>
+            <div class="award-paper-title">
+              A Data Collision Free MAC Protocol with Power Control for Large
+              Wireless Ad Hoc Networks
+            </div>
+            <div class="award-conf">
+              Workshop on Wireless, Ad Hoc, and Sensor Networks (WASN 2009)
+            </div>
+          </li>
+
+          <!-- 2007 最佳論文獎 (NCS) -->
+          <li class="award-item award-best best">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2007</span>
+                <span class="award-badge best">🥇 最佳論文獎</span>
+              </div>
+              <div class="award-date">Dec. 20-21, 2007</div>
+            </div>
+            <div class="award-paper-title">
+              On Avoiding Large Interference Range Collisions for Wireless Ad
+              Hoc Networks
+            </div>
+            <div class="award-conf">
+              National Computer Symposium (NCS 2007)
+            </div>
+          </li>
+
+          <!-- 2005 最佳論文獎 (WASN) -->
+          <li class="award-item award-best best">
+            <div class="award-header">
+              <div class="award-badges">
+                <span class="award-year">2005</span>
+                <span class="award-badge best">🥇 最佳論文獎</span>
+              </div>
+              <div class="award-date">Aug. 1-2, 2005</div>
+            </div>
+            <div class="award-paper-title">
+              Geo-BASS: Distributed Geometric-Based Activity Scheduling Schemes
+              for Wireless Sensor Networks
+            </div>
+            <div class="award-conf">
+              Workshop on Wireless Ad Hoc and Sensor Networks (WASN 2005)
+            </div>
           </li>
 
           <!-- 大專生國科會計畫 (112 年度) -->
